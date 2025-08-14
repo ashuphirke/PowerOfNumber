@@ -1,0 +1,14 @@
+C:\Ashwini 2\PowerOfNumber\obj\Debug\net7.0\PowerOfNumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Ashwini 2\PowerOfNumber\obj\Debug\net7.0\PowerOfNumber.AssemblyInfoInputs.cache
+C:\Ashwini 2\PowerOfNumber\obj\Debug\net7.0\PowerOfNumber.AssemblyInfo.cs
+C:\Ashwini 2\PowerOfNumber\obj\Debug\net7.0\PowerOfNumber.csproj.CoreCompileInputs.cache
+C:\Ashwini 2\PowerOfNumber\bin\Debug\net7.0\PowerOfNumber.exe
+C:\Ashwini 2\PowerOfNumber\bin\Debug\net7.0\PowerOfNumber.deps.json
+C:\Ashwini 2\PowerOfNumber\bin\Debug\net7.0\PowerOfNumber.runtimeconfig.json
+C:\Ashwini 2\PowerOfNumber\bin\Debug\net7.0\PowerOfNumber.dll
+C:\Ashwini 2\PowerOfNumber\bin\Debug\net7.0\PowerOfNumber.pdb
+C:\Ashwini 2\PowerOfNumber\obj\Debug\net7.0\PowerOfNumber.dll
+C:\Ashwini 2\PowerOfNumber\obj\Debug\net7.0\refint\PowerOfNumber.dll
+C:\Ashwini 2\PowerOfNumber\obj\Debug\net7.0\PowerOfNumber.pdb
+C:\Ashwini 2\PowerOfNumber\obj\Debug\net7.0\PowerOfNumber.genruntimeconfig.cache
+C:\Ashwini 2\PowerOfNumber\obj\Debug\net7.0\ref\PowerOfNumber.dll
